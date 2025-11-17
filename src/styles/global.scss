@@ -1,0 +1,40 @@
+@use "sass:color";
+@use "./_variables" as *;
+@use "./_mixins" as *;
+@use "bootstrap/scss/bootstrap";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: $font-family-base;
+  background-color: $color-surface;
+  color: $color-text;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f5f7fb 0%, #ffffff 35%);
+}
+
+.section-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: $color-primary-dark;
+}
+
+.overlap-card {
+  margin-top: -4rem;
+}

@@ -1,70 +1,58 @@
-# Getting Started with Create React App
+# My Agency UI
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React + TypeScript single page app for planning and tracking MetLife agency activities. The UI is split into pages (income plan, project 100, status, personal details, etc.) with shared components (header, cards, alerts, tables) styled with modular SCSS.
 
-## Available Scripts
+## Project structure
 
-In the project directory, you can run:
+```
+src/
+  components/common/*   // reusable UI (Alert, HeaderBar, Table, etc.)
+  pages/*               // routed screens
+  routes/AppRoutes.tsx  // central route definitions
+  styles/*              // global.scss + variables/mixins
+```
 
-### `npm start`
+## Scripts
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Command                        | Description                             |
+| ------------------------------ | --------------------------------------- |
+| `npm start`                    | Run dev server on http://localhost:3000 |
+| `npm run build`                | Production build in `build/`            |
+| `npm test -- --watchAll=false` | Execute Jest suites once                |
+| `npm run type-check`           | Standalone TypeScript check             |
+| `npm run lint`                 | ESLint (fails on warnings)              |
+| `npm run format`               | Prettier across repo                    |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Styling
 
-### `npm test`
+- `src/styles/global.scss` bootstraps Bootstrap 5, resets and theme helpers.
+- Component/page styles import shared tokens via `@use '../../styles/_variables'`.
+- Prefer BEM-ish class names (`.header-bar__nav`, `.alert__inner`) and avoid global overrides.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Routing
 
-### `npm run build`
+`AppRoutes.tsx` houses all route mappings. Each page owns its own header/footer usage, while `App.tsx` handles the app shell layout. The router is configured once in `index.tsx` (wrapping `<App />`) and uses RRv6 future flags to keep console noise down.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Testing
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Unit tests live next to their components (e.g. `components/common/Table/__test__`).
+- Use React Testing Library `screen` queries and avoid DOM traversal when possible.
+- Run `npm test -- --watchAll=false` in CI to keep runs deterministic.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Linting & Formatting
 
-### `npm run eject`
+- ESLint config extends CRA defaults plus Prettier integration (`.eslintrc.json`).
+- Warnings fail the `npm run lint` target to keep the codebase clean.
+- Prettier rules live in `.prettierrc`. Use `npm run format` before committing.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Type Safety Tips
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Base URL for imports is `src`, so prefer `import Header from 'components/common/HeaderBar/HeaderBar';`.
+- Component props should be typed explicitly; avoid `any`.
+- Utility code should live inside `src/utils` (create as needed) to keep pages/components lean.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Misc
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Jest is configured via `jest.config.js` to consume `setupTests.ts`.
+- Global DOM typings come from `src/react-app-env.d.ts`.
+- When adding new shared SCSS, register variables/mixins in `src/styles` so other modules can `@use` them.

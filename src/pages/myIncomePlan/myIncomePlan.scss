@@ -1,36 +1,37 @@
-body{
-background: #F2F2F2;  
+.income-plan,
+body {
+  background: #f2f2f2;
 }
 .floating-label-group {
   position: relative;
   margin-top: 16px;
-  
-  
 }
 
-.underline-input {
+.form-control.underline-input,
+.form-select.underline-input {
   border: none;
-  border-bottom: 2px solid #8E8F91;
+  border-bottom: 2px solid #8e8f91;
   border-radius: 0;
   padding: 12px 0;
-  background: transparent;
+  background-color: transparent;
   width: 100%;
   transition: border-color 0.2s ease;
+  box-shadow: none;
 }
 
-.underline-input:focus {
+.form-control.underline-input:focus,
+.form-select.underline-input:focus {
   outline: none;
   border-bottom-color: #007bff;
   box-shadow: none;
 }
 
 .form-select.underline-input {
-  
   padding: 10px 0;
   background-position: right 0 center;
   margin-right: 10px;
+  appearance: none;
 }
-
 
 .floating-label {
   position: absolute;
@@ -41,19 +42,13 @@ background: #F2F2F2;
   pointer-events: none;
   transition: all 0.2s ease;
   margin-bottom: 0;
-  
-
 }
 
 .floating-label--active {
   top: -10px;
   font-size: 0.8rem;
   color: #6c757d;
-  
-
 }
-
-
 
 .section-line {
   border: 0;
@@ -64,7 +59,7 @@ background: #F2F2F2;
 .section-line-2 {
   border: 0;
   border-top: 2px solid #6c757d;
-  margin-top: 1rem ;
+  margin-top: 1rem;
 }
 
 .overlap-card {
@@ -73,7 +68,6 @@ background: #F2F2F2;
 
 /* For tablets and below */
 @media (max-width: 768px) {
-
   .floating-label-group {
     margin-top: 12px;
   }
@@ -94,12 +88,11 @@ background: #F2F2F2;
   }
 
   .overlap-card {
-    margin-top: -30px; 
+    margin-top: -30px;
   }
 }
 
 @media (max-width: 480px) {
-
   .floating-label-group {
     margin-top: 10px;
   }

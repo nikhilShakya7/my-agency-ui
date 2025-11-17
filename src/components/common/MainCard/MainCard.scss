@@ -1,0 +1,44 @@
+@use "../../../styles/_mixins" as *;
+@use "../../../styles/_variables" as *;
+
+.custom-card {
+  @include shadow-card;
+  background-color: #fff;
+  padding: 0.5rem;
+}
+
+.custom-card-body {
+  padding: 2rem;
+}
+
+.custom-card-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+
+  h4 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: $color-primary-dark;
+  }
+}
+
+.section-line {
+  border: 0;
+  border-top: 3px solid $color-primary;
+  margin: 0 0 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .custom-card-body {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-card-body {
+    padding: 1rem;
+  }
+}

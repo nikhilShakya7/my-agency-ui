@@ -1,0 +1,38 @@
+@use "../../../styles/_variables" as *;
+@use "../../../styles/_mixins" as *;
+
+.alert {
+  @include shadow-card;
+  margin-bottom: 2.25rem;
+  padding: 1rem 1.5rem;
+  background-color: rgba($color-primary, 0.08);
+  border: 1px solid rgba($color-primary, 0.3);
+  border-radius: 1rem;
+
+  &__inner {
+    @include flex-center(row, 0.75rem);
+    align-items: flex-start;
+  }
+
+  &--warning {
+    background-color: rgba($color-accent, 0.15);
+    border-color: rgba($color-accent, 0.4);
+  }
+
+  &--success {
+    background-color: rgba(#22c55e, 0.15);
+    border-color: rgba(#22c55e, 0.4);
+  }
+
+  strong {
+    display: block;
+    margin-bottom: 0.25rem;
+    color: $color-primary-dark;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+}

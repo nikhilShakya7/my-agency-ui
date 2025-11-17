@@ -1,0 +1,35 @@
+@use "../../styles/_variables" as *;
+@use "../../styles/_mixins" as *;
+
+body {
+  background: #f2f2f2;
+}
+
+.activity-card {
+  border: 1px solid rgba($color-border, 0.6);
+  border-radius: 1rem;
+  padding: 1.5rem;
+
+  .card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: $color-primary-dark;
+  }
+
+  .card-text {
+    font-size: 0.9rem;
+    color: rgba($color-text, 0.8);
+  }
+}
+
+@media (max-width: 768px) {
+  .activity-card {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .activity-card {
+    padding: 1rem;
+  }
+}

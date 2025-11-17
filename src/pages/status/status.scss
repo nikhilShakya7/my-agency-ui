@@ -1,36 +1,49 @@
-.table {
+@use "../../styles/_variables" as *;
+
+.status-table {
   border-radius: 0.5rem;
   overflow: hidden;
 
-  th, td {
+  th,
+  td {
     vertical-align: middle;
     padding: 16px;
-    font-size: 14px;
-    // text-align: center;
-    
-    .status-badge {
+    font-size: 0.9rem;
+  }
+
+  a {
+    color: $color-primary;
+    border-bottom: 1px solid currentColor;
+    text-decoration: none;
+
+    &:hover {
+      color: lighten($color-primary, 10%);
+    }
+  }
+}
+
+.status-badge {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 10px; 
+  font-size: 0.75rem;
   padding: 6px 12px;
   border-radius: 50px;
   text-align: center;
 }
 
-/* Custom colors */
 .status-prospects {
-  background-color: #198754; 
+  background-color: #198754;
   color: white;
 }
 
 .status-calls {
-  background-color: #A4CE4E;
-  color: black;
+  background-color: #a4ce4e;
+  color: #0f172a;
 }
 
 .status-appointment {
-  background-color: #ffc107; /* bootstrap warning */
+  background-color: #ffc107;
   color: #212529;
 }
 
@@ -40,34 +53,11 @@
 }
 
 .status-closing {
-  background-color: #dc3545; /* bootstrap danger */
+  background-color: #dc3545;
   color: white;
 }
 
 .status-default {
-  background-color: #6c757d; /* bootstrap secondary */
+  background-color: #6c757d;
   color: white;
-}
-
-    
-    
-
-  
-  }
-
-
-//   tbody tr {
-//     border-bottom: 1px solid #dee2e6;
-//   }
-  a{
-    color: #228CC4;
-    border-bottom:1px solid ;
-    text-decoration: none;
-
-
-  }
-  a:hover{
-    color:#2793cd;
-    
-  }
 }
