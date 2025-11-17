@@ -1,0 +1,58 @@
+// .custom-card {
+//   background-color: #fff;
+//   border-radius: 0.75rem;
+// }
+
+
+body{
+background: #F2F2F2;  
+}
+ .card-body {
+  padding: 1.5rem;
+  margin-bottom: 10px;
+
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;                                                                                                                                                                      
+  color: #212529;
+}
+
+.custom-card .card-text {
+  font-size: 0.875rem;
+  width:300px;
+  color: #6c757d;
+}                
+
+ .custom-card.card-link {
+  font-size: 0.875rem;
+  color: #0d6efd;
+}
+
+.custom-card.card-link:hover {
+  text-decoration: underline;
+
+}
+
+@media (max-width: 768px) {
+  .custom-card .card-body {
+    padding: 1.25rem;
+  }
+  .custom-card .card-title {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-card .card-body {
+    padding:0.5rem;
+  }
+  .custom-card .card-title {
+    font-size: 1rem;               
+  }
+  .custom-card .card-text{
+    font-size: 0.9rem;
+    width:220px;
+  }
+}

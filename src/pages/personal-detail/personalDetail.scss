@@ -1,0 +1,21 @@
+.container {
+  font-size: 0.95rem;
+
+  small {
+    font-weight: 500;
+  }
+
+  strong {
+    font-size: 1rem;
+  }
+
+  .badge {
+    font-size: 0.75rem;
+    vertical-align: middle;
+  }
+
+  button {
+    border-radius: 6px;
+    padding: 0.5rem 1.2rem;
+  }
+}

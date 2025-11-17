@@ -1,0 +1,130 @@
+body{
+background: #F2F2F2;  
+}
+.floating-label-group {
+  position: relative;
+  margin-top: 16px;
+  
+  
+}
+
+.underline-input {
+  border: none;
+  border-bottom: 2px solid #8E8F91;
+  border-radius: 0;
+  padding: 12px 0;
+  background: transparent;
+  width: 100%;
+  transition: border-color 0.2s ease;
+}
+
+.underline-input:focus {
+  outline: none;
+  border-bottom-color: #007bff;
+  box-shadow: none;
+}
+
+.form-select.underline-input {
+  
+  padding: 10px 0;
+  background-position: right 0 center;
+  margin-right: 10px;
+}
+
+
+.floating-label {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 0.85rem;
+  color: #6c757d;
+  pointer-events: none;
+  transition: all 0.2s ease;
+  margin-bottom: 0;
+  
+
+}
+
+.floating-label--active {
+  top: -10px;
+  font-size: 0.8rem;
+  color: #6c757d;
+  
+
+}
+
+
+
+.section-line {
+  border: 0;
+  border-top: 1px solid rgb(64, 64, 218);
+  margin: 1rem 0;
+}
+
+.section-line-2 {
+  border: 0;
+  border-top: 2px solid #6c757d;
+  margin-top: 1rem ;
+}
+
+.overlap-card {
+  margin-top: -50px;
+}
+
+/* For tablets and below */
+@media (max-width: 768px) {
+
+  .floating-label-group {
+    margin-top: 12px;
+  }
+
+  .underline-input {
+    padding: 10px 0;
+    font-size: 0.95rem;
+  }
+
+  .floating-label {
+    left: 5px;
+    font-size: 0.8rem;
+  }
+
+  .floating-label--active {
+    top: -8px;
+    font-size: 0.75rem;
+  }
+
+  .overlap-card {
+    margin-top: -30px; 
+  }
+}
+
+@media (max-width: 480px) {
+
+  .floating-label-group {
+    margin-top: 10px;
+  }
+
+  .underline-input {
+    padding: 8px 0;
+    font-size: 0.9rem;
+  }
+
+  .floating-label {
+    left: 3px;
+    top: 12px;
+    font-size: 0.75rem;
+  }
+
+  .floating-label--active {
+    top: -6px;
+    font-size: 0.7rem;
+  }
+
+  .overlap-card {
+    margin-top: -20px;
+  }
+
+  .form-select.underline-input {
+    width: 100%;
+  }
+}

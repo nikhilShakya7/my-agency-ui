@@ -1,0 +1,38 @@
+.header-bar {
+  background-color: #0077be;
+  color: white;
+  padding: 60px 0 30px 0; 
+  margin-bottom: 0;
+  position: relative;
+  height: 150px;
+}
+
+.overlap-card {
+  position: relative;
+  top: -80px; 
+  z-index: 2;
+}
+
+.breadcrumb-link {
+  color: white;
+  text-decoration: none;
+
+}
+
+.breadcrumb-link:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb {
+  background-color: transparent;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+  color: white;
+}
+
+.header-item{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
