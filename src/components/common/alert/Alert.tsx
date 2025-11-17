@@ -1,4 +1,4 @@
-import "./Alert.scss";
+import "./alert.scss";
 
 type AlertProps = {
   message: string;

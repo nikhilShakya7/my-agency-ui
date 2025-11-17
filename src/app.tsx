@@ -1,5 +1,5 @@
-import "./App.scss";
-import AppRoutes from "./routes/AppRoutes";
+import "./app.scss";
+import AppRoutes from "@/routes/app-routes";
 
 const App = (): JSX.Element => (
   <div className="app-shell">

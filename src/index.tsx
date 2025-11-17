@@ -3,9 +3,9 @@ import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 
 import "bootstrap/dist/css/bootstrap.min.css";
-import App from "./App";
-import reportWebVitals from "./reportWebVitals";
-import "./styles/global.scss";
+import App from "@/app";
+import reportWebVitals from "@/report-web-vitals";
+import "@/styles/global.scss";
 
 const rootElement = document.getElementById("root");
 if (!rootElement) {

@@ -53,6 +53,6 @@ src/
 
 ## Misc
 
-- Jest is configured via `jest.config.js` to consume `setupTests.ts`.
+- Jest is configured via `jest.config.js` to consume `setup-tests.ts`.
 - Global DOM typings come from `src/react-app-env.d.ts`.
 - When adding new shared SCSS, register variables/mixins in `src/styles` so other modules can `@use` them.

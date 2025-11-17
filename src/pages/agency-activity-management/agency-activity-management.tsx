@@ -1,11 +1,11 @@
 import { createElement, type ComponentType } from "react";
 import { FaChartBar, FaHammer, FaUserFriends, FaFileInvoiceDollar, FaHome } from "react-icons/fa";
 
-import Footer from "components/common/Footer/Footer";
-import HeaderBar from "components/common/HeaderBar/HeaderBar";
-import MainCard from "components/common/MainCard/MainCard";
+import Footer from "@/components/common/footer/footer";
+import HeaderBar from "@/components/common/header-bar/header-bar";
+import MainCard from "@/components/common/main-card/main-card";
 
-import "./AgencyActivityManagement.scss";
+import "./agency-activity-management.scss";
 const iconFactory = (IconComponent: ComponentType<any>) => () =>
   createElement(IconComponent, { size: 28, className: "text-primary" });
 

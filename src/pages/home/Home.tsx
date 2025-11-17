@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
 
-import Footer from "components/common/Footer/Footer";
-import HeaderBar from "components/common/HeaderBar/HeaderBar";
-import MainCard from "components/common/MainCard/MainCard";
+import Footer from "@/components/common/footer/footer";
+import HeaderBar from "@/components/common/header-bar/header-bar";
+import MainCard from "@/components/common/main-card/main-card";
 
-import "./Home.scss";
+import "./home.scss";
 
 type HomeLink = {
   title: string;

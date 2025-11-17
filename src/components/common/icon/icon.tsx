@@ -3,7 +3,7 @@ import { forwardRef, memo } from "react";
 import cn from "classnames";
 
 import getIcon from "./import";
-import "./Icon.scss";
+import "./icon.scss";
 
 type IconProps = {
   testId?: string;

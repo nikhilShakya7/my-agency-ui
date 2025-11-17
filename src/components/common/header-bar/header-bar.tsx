@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import "./HeaderBar.scss";
+import "./header-bar.scss";
 
 export type HeaderBarProps = {
   title: string;

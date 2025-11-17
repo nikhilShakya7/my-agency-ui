@@ -1,4 +1,4 @@
-import "./Footer.scss";
+import "./footer.scss";
 
 const Footer = (): JSX.Element => (
   <footer className="footer-bar">

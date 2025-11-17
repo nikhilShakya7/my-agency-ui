@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import clsx from "classnames";
-import "./MainCard.scss";
+import "./main-card.scss";
 
 type MainCardProps = {
   title?: string;

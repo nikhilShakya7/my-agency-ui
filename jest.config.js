@@ -4,7 +4,10 @@ const createJestConfig = require("react-scripts/scripts/utils/createJestConfig")
 const customConfig = {
   rootDir: path.resolve(__dirname),
   testMatch: ["<rootDir>/src/**/*.(spec|test).(ts|tsx)"],
-  setupFilesAfterEnv: ["<rootDir>/src/setupTests.ts"],
+  setupFilesAfterEnv: ["<rootDir>/src/setup-tests.ts"],
+  moduleNameMapper: {
+    "^@/(.*)$": "<rootDir>/src/$1",
+  },
 };
 
 module.exports = createJestConfig(

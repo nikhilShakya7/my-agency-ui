@@ -1,6 +1,6 @@
 import { render, screen, fireEvent, cleanup, within } from "@testing-library/react";
 import "@testing-library/jest-dom";
-import Table from "../Table";
+import Table from "../table";
 
 afterEach(cleanup);
 
